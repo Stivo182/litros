@@ -6,6 +6,7 @@
     .Описание("Трэкер библиотек OneScript на GitHub")
     .ВерсияСреды("2.2.0")
     .ВключитьФайл("src")
+    .ВключитьФайл("oscript_modules")
     .ВключитьФайл("packagedef")
     .ВключитьФайл("autumn-properties.json")
     .ВключитьФайл("LICENSE")
